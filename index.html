@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>GSK x Nuvalent: Small Targets, a $10.6B Check</title>
+<meta name="description" content="A mobile executive analysis of why GSK paid $10.6B for Nuvalent, and what the deal says about precision oncology BD." />
+<meta property="og:title" content="GSK x Nuvalent: Small Targets, a $10.6B Check" />
+<meta property="og:description" content="Why GSK's Nuvalent deal is less about rare mutations and more about high-certainty, globally scalable precision oncology control points." />
+<meta property="og:type" content="article" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#f8f7f4" />
+<style>
+  :root{
+    --bg:#f8f7f4; --paper:#ffffff; --sand:#f1eee8; --sand2:#ebe7dd; --ink:#1b1b1b; --muted:#6f6a62;
+    --line:#ded9cf; --blue:#2f5aa8; --blue2:#dfe8ff; --dark:#182033; --gold:#aa7a28; --red:#a74331; --green:#3f7a5a;
+    --shadow:0 18px 50px rgba(33,31,28,.09); --radius:24px; --radius2:16px;
+    --serif:"EB Garamond", Georgia, "Times New Roman", serif;
+    --sans:"DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;background:var(--bg)}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.58;letter-spacing:.01em}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  ::selection{background:var(--blue);color:#fff}
+  .progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--blue),#82a5e7);width:0;z-index:30;box-shadow:0 0 12px rgba(47,90,168,.35)}
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(248,247,244,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(222,217,207,.8)}
+  .topbar-inner{display:flex;gap:8px;overflow:auto;padding:10px 14px 10px;scrollbar-width:none;max-width:860px;margin:0 auto}
+  .topbar-inner::-webkit-scrollbar{display:none}
+  .chip{white-space:nowrap;border:1px solid var(--line);background:rgba(255,255,255,.75);color:#34312d;border-radius:999px;padding:7px 12px;font-size:12px;font-family:var(--mono);box-shadow:0 4px 14px rgba(33,31,28,.04)}
+  .chip.active{background:var(--dark);color:#fff;border-color:var(--dark)}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+  .hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:30px;background:radial-gradient(circle at 12% 12%, #fff 0, #fff 24%, transparent 25%),linear-gradient(145deg,#fff,#f1eee7);padding:28px 22px 24px;box-shadow:var(--shadow)}
+  .hero:after{content:"";position:absolute;right:-74px;top:-70px;width:210px;height:210px;border-radius:50%;border:1px solid rgba(47,90,168,.22);background:radial-gradient(circle,#dfe8ff 0 22%,transparent 23% 100%)}
+  .eyebrow{font-family:var(--mono);font-size:11px;color:var(--blue);letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+  h1{font-family:var(--serif);font-weight:600;line-height:.98;font-size:45px;letter-spacing:0;margin:16px 0 12px;max-width:13ch}
+  .subtitle{font-size:17px;color:#34312d;margin:0;max-width:34em}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+  .metric{background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px 12px;min-height:82px;box-shadow:0 8px 22px rgba(33,31,28,.05)}
+  .metric b{display:block;font-family:var(--serif);font-size:29px;line-height:1;color:var(--ink);letter-spacing:-.04em}
+  .metric span{display:block;margin-top:6px;color:var(--muted);font-size:12px;line-height:1.35}
+  .datefix{margin-top:14px;border-left:3px solid var(--gold);background:#fff8ec;border-radius:14px;padding:10px 12px;font-size:13px;color:#5c4426}
+  section{margin-top:18px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:0 12px 34px rgba(33,31,28,.06);overflow:hidden}
+  .section-head{padding:18px 18px 4px}
+  .kicker{font-family:var(--mono);font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+  h2{font-family:var(--serif);font-weight:600;line-height:1.04;font-size:30px;letter-spacing:0;margin:8px 0 8px}
+  h3{font-family:var(--serif);font-size:23px;line-height:1.08;margin:0 0 10px;letter-spacing:0}
+  .lead{font-size:16px;color:#3b3731;margin:0 0 12px}
+  .body{padding:12px 18px 20px}
+  .dark{background:var(--dark);color:#fff;border-color:#28334f}.dark *{color:inherit}.dark .muted,.dark p{color:#dde6f7}.dark .kicker{color:#afc6ff}.dark .pill{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.18);color:#fff}.dark .note{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:#f7f9ff}.dark a{color:#cfe0ff}.dark .cite{color:#dbe8ff}
+  .thesis{font-family:var(--serif);font-size:28px;line-height:1.15;letter-spacing:0;margin:0 0 10px}
+  .muted{color:var(--muted)}
+  .pillrow{display:flex;gap:8px;overflow:auto;padding-bottom:2px;margin:12px 0 0;scrollbar-width:none}.pillrow::-webkit-scrollbar{display:none}
+  .pill{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:11px;font-family:var(--mono);color:#45413b;background:#fbfaf8}
+  .dealmap{padding:0 14px 18px}
+  .asset{border:1px solid var(--line);border-radius:20px;padding:15px;margin-top:10px;background:linear-gradient(180deg,#fff,#fbfaf7)}
+  .asset-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:10px}
+  .asset-name{font-family:var(--serif);font-size:25px;line-height:1;font-weight:600;letter-spacing:0}
+  .tag{font-family:var(--mono);font-size:10px;line-height:1;border:1px solid var(--line);border-radius:999px;padding:5px 7px;color:var(--blue);background:var(--blue2);white-space:nowrap}
+  .asset p{margin:0;color:#4a453d;font-size:14px}.asset small{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid1{display:grid;gap:10px}
+  .card{border:1px solid var(--line);border-radius:20px;background:#fff;padding:15px;box-shadow:0 8px 24px rgba(33,31,28,.04)}
+  .card .num{font-family:var(--serif);font-size:32px;line-height:1;letter-spacing:0;color:var(--blue)}
+  .card .label{font-family:var(--mono);font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:5px}
+  .card p{font-size:13px;color:#4a453d;margin:8px 0 0;line-height:1.45}
+  .flow{display:grid;gap:8px;margin-top:10px}.step{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}.dot{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-family:var(--mono);font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}.step div:last-child{border-bottom:1px solid var(--line);padding-bottom:10px}.step:last-child div:last-child{border-bottom:0}.step b{display:block;margin-bottom:3px}.step span{color:var(--muted);font-size:13px;line-height:1.45}
+  .equation{font-family:var(--serif);font-size:24px;line-height:1.22;letter-spacing:0;background:#fbfaf7;border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0;color:#221f1c}.equation .mono{font-family:var(--mono);font-size:11px;color:var(--blue);display:block;margin-bottom:6px;letter-spacing:.06em}.factor{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:16px;background:#fff;padding:10px 12px;margin-top:8px}.factor b{font-size:14px}.factor span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .quote{font-family:var(--serif);font-size:24px;line-height:1.18;letter-spacing:0;border-left:4px solid var(--blue);padding:4px 0 4px 14px;margin:8px 0 16px}.quote em{font-style:normal;color:var(--blue)}
+  .matrix{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.quad{min-height:118px;border:1px solid var(--line);border-radius:18px;padding:12px;background:#fbfaf8}.quad b{font-family:var(--serif);font-size:20px;display:block;line-height:1.05}.quad span{display:block;margin-top:7px;color:var(--muted);font-size:12px;line-height:1.35}.quad.hit{background:var(--dark);border-color:var(--dark);color:#fff}.quad.hit span{color:#e4ebfa}.quad.hit b{color:#fff}
+  .warning{border:1px solid #edd4c8;background:#fff5f0;color:#5e2b21;border-radius:18px;padding:13px;margin-top:10px;font-size:13px}.warning b{display:block;margin-bottom:5px;color:#5e2b21}
+  .timeline{position:relative;margin-top:12px;padding-left:16px}.timeline:before{content:"";position:absolute;top:4px;bottom:4px;left:5px;width:1px;background:var(--line)}.tl{position:relative;margin:0 0 13px;padding-left:13px}.tl:before{content:"";position:absolute;left:-15px;top:4px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--blue)}.tl b{display:block;font-size:13px}.tl span{display:block;color:var(--muted);font-size:12px;line-height:1.35;margin-top:2px}
+  .svgbox{border:1px solid var(--line);border-radius:20px;background:#fff;padding:8px;margin-top:10px;overflow:hidden}.svgbox svg{width:100%;height:auto;display:block}
+  .note{background:#fbfaf8;border:1px solid var(--line);border-radius:18px;padding:12px;margin-top:12px;font-size:13px;color:#534d43}.note b{font-family:var(--mono);font-size:11px;color:var(--blue);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px}
+  .checklist{display:grid;gap:8px;margin-top:12px}.check{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:16px;padding:10px;background:#fff}.check i{width:22px;height:22px;border-radius:50%;font-style:normal;background:var(--blue2);color:var(--blue);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;font-weight:800}.check b{display:block}.check span{font-size:13px;color:var(--muted);line-height:1.4}
+  .sources{font-size:13px}.source{border-top:1px solid var(--line);padding:12px 0}.source:first-child{border-top:0}.source b{font-family:var(--mono);color:var(--blue);font-size:12px}.source span{display:block;color:var(--muted);margin-top:4px}.cite{font-family:var(--mono);font-size:.62em;vertical-align:super;font-weight:800;padding:0 1px;color:var(--blue)}
+  .toolbar{display:flex;gap:8px;margin-top:14px}.btn{appearance:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 12px;font-family:var(--mono);font-size:11px;color:#2d2a26;box-shadow:0 6px 18px rgba(33,31,28,.04)}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;background:var(--dark);color:#fff;border-radius:999px;padding:10px 14px;font-size:12px;font-family:var(--mono);transition:.25s;z-index:50;box-shadow:0 14px 34px rgba(0,0,0,.22)}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  footer{margin:22px 0 0;color:var(--muted);font-size:11px;text-align:center;font-family:var(--mono)}
+  @media (min-width:720px){.wrap{padding-left:22px;padding-right:22px}.hero{padding:34px}.hero-grid{grid-template-columns:repeat(4,1fr)}h1{font-size:62px;max-width:13ch}.grid2{grid-template-columns:repeat(4,1fr)}.matrix{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav class="topbar"><div class="topbar-inner" id="nav"><a class="chip active" href="#top">THESIS</a><a class="chip" href="#facts">FACTS</a><a class="chip" href="#why">WHY $10.6B</a><a class="chip" href="#assets">ASSETS</a><a class="chip" href="#china">CHINA</a><a class="chip" href="#decision">BD CANVAS</a><a class="chip" href="#sources">SOURCES</a></div></nav>
+<main class="wrap" id="top">
+  <header class="hero">
+    <div class="eyebrow">GSK x Nuvalent · mobile brief</div>
+    <h1>Small Targets, a $10.6B Check</h1>
+    <p class="subtitle">While many companies still crowd into the narrow alleys of the largest indications, GSK did not buy a rare mutation story. It bought a diagnosable, registrable, globally scalable precision oncology control point.</p>
+    <div class="hero-grid">
+      <div class="metric"><b>$10.6B</b><span>all-cash total equity value</span></div>
+      <div class="metric"><b>$124</b><span>cash per share; about 40% premium</span></div>
+      <div class="metric"><b>2+1</b><span>late-stage ROS1/ALK plus early HER2 asset</span></div>
+      <div class="metric"><b>2026</b><span>both FDA review target dates fall this year</span></div>
+    </div>
+    <div class="datefix"><b>Date correction:</b> The formal public announcement date was June 9, 2026, not May. May 27 was Nuvalent's update on two NDA/FDA reviews and global expansion progress.<a class="cite" href="#src1">1</a><a class="cite" href="#src2">2</a></div>
+    <div class="toolbar"><button class="btn primary" onclick="copySummary()">Copy core thesis</button><a class="btn" href="#sources">View sources</a></div>
+  </header>
+
+  <section class="dark" id="thesis">
+    <div class="section-head"><div class="kicker">01 · Core thesis</div><h2>This is not a small-target comeback story. It is a certainty-premium story.</h2></div>
+    <div class="body">
+      <p class="thesis">MNCs will pay very large checks for small patient groups when they can buy three things:<br>a clear resistance pathway, a cleanly differentiated molecule, and a patient pool that a global commercial system can scale quickly.</p>
+      <p>The real contrast is not <b>large indication vs small target</b>. It is <b>crowded but uncertain</b> vs <b>narrow but controllable</b>. Companies that screen targets only by patient count will systematically miss this kind of BD value.</p>
+      <div class="pillrow"><span class="pill">validated target</span><span class="pill">registration-ready</span><span class="pill">CNS + resistance</span><span class="pill">same prescriber base</span><span class="pill">multi-product franchise</span></div>
+    </div>
+  </section>
+
+  <section id="facts">
+    <div class="section-head"><div class="kicker">02 · Fact base</div><h2>Start with the deal architecture: GSK did not just buy two drugs. It bought a lung precision oncology platform.</h2></div>
+    <div class="body">
+      <div class="grid2">
+        <div class="card"><div class="num">$9.4B</div><div class="label">net investment</div><p>Estimated net investment after Nuvalent's cash balance.</p></div>
+        <div class="card"><div class="num">40%</div><div class="label">premium</div><p>Premium to Nuvalent's last closing share price.</p></div>
+        <div class="card"><div class="num">Sep 18</div><div class="label">zidesamtinib PDUFA</div><p>FDA target action date for the ROS1 program.</p></div>
+        <div class="card"><div class="num">Nov 27</div><div class="label">neladalkib PDUFA</div><p>FDA target action date for the ALK program.</p></div>
+      </div>
+      <div class="note"><b>TAKEAWAY</b>The transaction value does not come from a single bet on a small target. It comes from two potential near-term launch assets, an early HER2 asset, a preclinical engine, and portfolio synergy with GSK's existing lung oncology ADC platform.<a class="cite" href="#src1">1</a></div>
+      <div class="timeline">
+        <div class="tl"><b>Sep 2025 · ROS1 pivotal readout</b><span>Zidesamtinib data in TKI-pretreated ROS1-positive NSCLC were presented at the WCLC 2025 Presidential Symposium.</span></div>
+        <div class="tl"><b>Nov 2025 · ALK topline</b><span>Neladalkib disclosed ORR and DOR data in 253 patients with ALK-positive NSCLC previously treated with ALK TKIs.</span></div>
+        <div class="tl"><b>May 27, 2026 · Two NDAs under review</b><span>Zidesamtinib and neladalkib entered FDA review; neladalkib received Priority Review.</span></div>
+        <div class="tl"><b>Jun 9, 2026 · GSK makes the move</b><span>GSK announced the $10.6B all-cash acquisition of Nuvalent.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="section-head"><div class="kicker">03 · Why $10.6B</div><h2>How can patient segments below 5% support a ten-billion-dollar deal?</h2></div>
+    <div class="body">
+      <div class="quote">Because NPV here is not determined by patient count alone. It is jointly driven by <em>diagnostic capture x treatment duration x pricing power x global replicability x probability of success</em>.</div>
+      <div class="equation"><span class="mono">VALUE LOGIC</span>Asset value ≈ Patient pool x Dx penetration x Line expansion x Duration x Price x Global capture x PoS</div>
+      <div class="factor"><b>Small patient pool</b><span>1-5%</span></div>
+      <div class="factor"><b>High diagnostic tractability</b><span>NGS / fusion testing</span></div>
+      <div class="factor"><b>Long treatment duration</b><span>chronic targeted therapy</span></div>
+      <div class="factor"><b>Higher regulatory certainty</b><span>BTD / orphan / PDUFA</span></div>
+      <div class="factor"><b>Same global medical problem</b><span>CNS + resistance</span></div>
+      <div class="svgbox" aria-label="Value bridge visual">
+        <svg viewBox="0 0 360 190" role="img">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2f5aa8"/><stop offset="1" stop-color="#89a7e0"/></linearGradient></defs>
+          <rect x="8" y="12" width="344" height="166" rx="18" fill="#fbfaf7" stroke="#ded9cf"/>
+          <text x="24" y="38" font-family="Georgia" font-size="20" fill="#1b1b1b">Rare target value bridge</text>
+          <g font-family="ui-monospace,monospace" font-size="9" fill="#6f6a62">
+            <text x="27" y="150">prevalence</text><text x="103" y="150">testing</text><text x="174" y="150">duration</text><text x="252" y="150">global</text>
+          </g>
+          <rect x="34" y="112" width="42" height="26" rx="8" fill="#d9d3c8"/>
+          <rect x="108" y="91" width="42" height="47" rx="8" fill="#c9d7f5"/>
+          <rect x="184" y="63" width="42" height="75" rx="8" fill="#8fabdd"/>
+          <rect x="260" y="36" width="42" height="102" rx="8" fill="url(#g)"/>
+          <path d="M76 124 C94 116, 92 103,108 99 M150 102 C169 91,168 76,184 72 M226 75 C246 64,243 49,260 45" fill="none" stroke="#aa7a28" stroke-width="2" stroke-dasharray="4 4"/>
+          <text x="263" y="29" font-family="ui-monospace,monospace" font-size="10" fill="#2f5aa8">NPV leverage</text>
+        </svg>
+      </div>
+      <div class="note"><b>SMALL IS NOT ENOUGH</b>A rare target becomes a high-certainty asset only when the clinical pathway is narrow, the unmet need is hard, the biomarker is testable, the effect is provable, and the development path is globally scalable.</div>
+    </div>
+  </section>
+
+  <section id="assets">
+    <div class="section-head"><div class="kicker">04 · What GSK bought</div><h2>Three assets, one logic: use selectivity, CNS activity, and resistance coverage to rewrite validated targets.</h2></div>
+    <div class="dealmap">
+      <div class="asset">
+        <div class="asset-top"><div class="asset-name">Zidesamtinib</div><span class="tag">ROS1 · NDA under review</span></div>
+        <p>Brain-penetrant, ROS1-selective, and TRK-sparing. It was designed to cover resistance mutations such as G2032R while reducing TRK-related CNS toxicity. In TKI-pretreated ROS1-positive NSCLC, ILCN reported ORR of 44%, ORR of 55% after one prior TKI, a 12-month DOR rate of 78%, and preliminary ORR of 89% in TKI-naive patients.<a class="cite" href="#src3">3</a></p>
+        <small>PDUFA target date: Sep 18, 2026; FDA breakthrough therapy and orphan designations.<a class="cite" href="#src1">1</a></small>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><div class="asset-name">Neladalkib</div><span class="tag">ALK · priority review</span></div>
+        <p>ALK-selective, brain-penetrant, and TRK-sparing. It targets resistance after prior ALK TKIs, including G1202R and compound mutations. Nuvalent disclosed ORR of 31% in 253 ALK TKI-pretreated patients, 12- and 18-month DOR rates of 64% and 53%, and ORR of 46% in the lorlatinib-naive subgroup.<a class="cite" href="#src4">4</a></p>
+        <small>PDUFA target date: Nov 27, 2026; FDA Priority Review, breakthrough therapy designation, and orphan designation.<a class="cite" href="#src2">2</a></small>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><div class="asset-name">NVL-330</div><span class="tag">HER2 · phase I</span></div>
+        <p>A potential best-in-class HER2 inhibitor in Phase I for HER2-altered NSCLC. Its significance is not current cash flow. It helps move Nuvalent from a two-asset company toward a structure-based precision oncology engine.<a class="cite" href="#src1">1</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><div class="kicker">05 · Strategic read-through</div><h2>GSK bought a lung oncology entry point, not isolated ROS1 and ALK assets.</h2></div>
+    <div class="body">
+      <div class="flow">
+        <div class="step"><div class="dot">1</div><div><b>Same commercial contact surface</b><span>ROS1, ALK, HER2, and B7-H3 all sit inside the lung oncology ecosystem: the same pathology, NGS, thoracic surgery, thoracic oncology, and patient-identification networks.</span></div></div>
+        <div class="step"><div class="dot">2</div><div><b>Same BD preference</b><span>Across IDRx and Nuvalent, GSK repeatedly emphasizes validated targets, unmet need, and selectivity/tolerability gaps rather than simply chasing the hottest modality.</span></div></div>
+        <div class="step"><div class="dot">3</div><div><b>Same portfolio gap-fill</b><span>Nuvalent and Ris-Rez B7-H3 ADC create a broader lung franchise: small-molecule precision therapy for driver-defined patients and ADCs for larger pan-tumor or lung cancer pools.</span></div></div>
+      </div>
+      <div class="note"><b>PORTFOLIO VIEW</b>GSK used a similar logic in its 2025 acquisition of IDRx: a highly selective KIT TKI designed to cover key primary and secondary KIT mutations in GIST and address resistance and tolerability gaps after existing therapies.<a class="cite" href="#src5">5</a> Nuvalent is therefore not a one-off impulse. It is part of GSK's continuing oncology franchise rebuild.</div>
+    </div>
+  </section>
+
+  <section id="china">
+    <div class="section-head"><div class="kicker">06 · China implication</div><h2>The sharpest lesson for China biotech: MNCs are not buying what is fashionable. They are buying what is hard.</h2></div>
+    <div class="body">
+      <div class="quote">Local project selection often asks: is the indication large enough?<br>MNC BD asks: is the problem clear enough, is the differentiation hard enough, and can the global owner scale it immediately?</div>
+      <div class="checklist">
+        <div class="check"><i>1</i><div><b>Do not only fight for the largest indications</b><span>Instead of squeezing out marginal gains in crowded PD-1, EGFR, ADC, or Claudin pools, solve a resistance, toxicity, or CNS problem that physicians see every day in a biomarker-defined population.</span></div></div>
+        <div class="check"><i>2</i><div><b>The target can be small; the clinical problem cannot be small</b><span>ROS1 and ALK segments are small, but patients are often younger, treatment lines are long, brain metastases are common, and resistance mechanisms are clear. That turns a small target into a long-duration treatment asset.</span></div></div>
+        <div class="check"><i>3</i><div><b>Differentiation must be encoded in molecular design</b><span>Selectivity, brain penetration, TRK sparing, and mutation coverage are not marketing phrases. They are the evidence chain behind regulatory confidence, physician adoption, and MNC premium.</span></div></div>
+        <div class="check"><i>4</i><div><b>Turn a single asset into a micro-franchise</b><span>Nuvalent did not sell a one-project story. ROS1, ALK, HER2, and the preclinical engine share the same technical theme and commercial contact surface.</span></div></div>
+        <div class="check"><i>5</i><div><b>Globalization must start before the BD window</b><span>Global KOL work, FDA interaction, patient advocacy, expanded access, diagnostic pathways, and commercial readiness all reduce the uncertainty for an MNC acquirer.</span></div></div>
+      </div>
+      <div class="warning"><b>Reverse warning</b>Not every small target is worth pursuing. If the biomarker is not routinely tested, patients are hard to concentrate, existing therapies are already strong, resistance biology is unclear, or the global registration path is weak, a small target remains a small market.</div>
+    </div>
+  </section>
+
+  <section id="decision">
+    <div class="section-head"><div class="kicker">07 · BD decision canvas</div><h2>Use this quadrant to rescreen potential China Nuvalents.</h2></div>
+    <div class="body">
+      <div class="matrix">
+        <div class="quad"><b>Large pool x weak differentiation</b><span>The most dangerous zone: the market looks large, but BD buyers will heavily discount crowding, price pressure, and me-too risk.</span></div>
+        <div class="quad"><b>Large pool x strong differentiation</b><span>Attractive, but R&D cost, comparator pressure, and commercial battle intensity are much higher. This suits platform-scale companies.</span></div>
+        <div class="quad"><b>Small pool x weak differentiation</b><span>A meaningless niche: few patients, weak evidence, difficult diagnostics, limited revenue scale, and little strategic value.</span></div>
+        <div class="quad hit"><b>Small pool x high certainty</b><span>The Nuvalent zone: validated target, clear unmet need, near-term regulatory pathway, and global scalability.</span></div>
+      </div>
+      <div class="note"><b>PROJECT THRESHOLD</b>A small-target project deserves serious investment only if four conditions are met: biomarker testing is accepted in guidelines or clinical pathways; the resistance, toxicity, or CNS problem is clear; early efficacy endpoints are measurable and regulator-relevant; and the program can support a second or third asset in the same therapeutic area.</div>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="section-head"><div class="kicker">08 · Executive takeaway</div><h2>The iron-throne strategy is not always wrong. But it cannot be the only strategy.</h2></div>
+    <div class="body">
+      <p class="thesis">For the next wave of China-to-global BD, companies should not only ask, can we become global best-in-class? They should also ask, have we defined a high-certainty enclave that an MNC can take over directly?</p>
+      <p>Nuvalent's answer is to turn a very small patient population into a control point that is clear, global, registrable, and commercializable. The 17th me-too asset in a large indication may be worth less than the first truly best-in-class asset in a smaller indication.</p>
+      <div class="note"><b>ONE-LINE SUMMARY</b>GSK is not paying for rare mutations. It is paying for a high-certainty global franchise inside small patient populations.</div>
+    </div>
+  </section>
+
+  <section id="sources">
+    <div class="section-head"><div class="kicker">Sources</div><h2>Sources and evidence strength</h2></div>
+    <div class="body sources">
+      <div class="source" id="src1"><b>1 · GSK official press release · Jun 9, 2026</b><a href="https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-nuvalent-inc/" target="_blank" rel="noreferrer">GSK enters agreement to acquire Nuvalent, Inc.</a><span>Transaction value, $124 per share, 40% premium, zidesamtinib and neladalkib PDUFA dates, NVL-330, and portfolio logic with Ris-Rez.</span></div>
+      <div class="source" id="src2"><b>2 · Nuvalent official update · May 27, 2026</b><a href="https://investors.nuvalent.com/2026-05-27-Nuvalent-Announces-Key-Program-and-Business-Updates%2C-Strengthening-Foundation-for-Global-Leadership-in-ROS1-and-ALK-positive-NSCLC" target="_blank" rel="noreferrer">Key program and business updates</a><span>Neladalkib NDA accepted with Priority Review; zidesamtinib NDA under review; global expansion setup.</span></div>
+      <div class="source" id="src3"><b>3 · ILCN / WCLC coverage · Sep 23, 2025</b><a href="https://www.ilcn.org/arros-1-findings-reinforce-potential-of-zidesamtinib-in-pretreated-ros1-altered-nsclc/" target="_blank" rel="noreferrer">ARROS-1 findings reinforce potential of zidesamtinib</a><span>Zidesamtinib ORR, DOR, G2032R, intracranial response, and safety reporting.</span></div>
+      <div class="source" id="src4"><b>4 · Nuvalent official topline · Nov 17, 2025</b><a href="https://investors.nuvalent.com/2025-11-17-Nuvalent-Announces-Positive-Topline-Pivotal-Data-from-ALKOVE-1-Clinical-Trial-of-Neladalkib-for-TKI-Pre-treated-Patients-with-Advanced-ALK-positive-NSCLC" target="_blank" rel="noreferrer">Positive topline ALKOVE-1 data</a><span>Neladalkib ORR, DOR, RP2D, and trial design in 253 ALK TKI-pretreated patients.</span></div>
+      <div class="source" id="src5"><b>5 · GSK official press release · Jan 13, 2025</b><a href="https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-idrx-inc/" target="_blank" rel="noreferrer">GSK enters agreement to acquire IDRx</a><span>GSK precision oncology BD preference: validated targets, mutation coverage, and tolerability gaps.</span></div>
+      <div class="source" id="src6"><b>6 · GSK / Hansoh context · Mar 23, 2026</b><a href="https://www.gsk.com/en-gb/media/press-releases/gsk-s-b7-h3-targeted-antibody-drug-conjugate-risvutatug-rezetecan-granted-orphan-drug-designation-for-small-cell-lung-cancer-in-japan/" target="_blank" rel="noreferrer">Ris-Rez B7-H3 ADC development context</a><span>Ris-Rez global rights, Phase III development, and lung oncology portfolio expansion context.</span></div>
+    </div>
+  </section>
+  <footer>Generated Jun 9, 2026 · Mobile HTML · Markwin Viz Pro style · For strategic discussion only, not investment or medical advice.</footer>
+</main>
+<div class="toast" id="toast">Copied</div>
+<script>
+const summary = `Core thesis: GSK's $10.6B all-cash acquisition of Nuvalent is not a bet on rare ROS1/ALK mutations alone. It is a bet on a diagnosable, registrable, globally scalable lung precision oncology control point. Nuvalent's value comes from validated targets, clear resistance/CNS/tolerability gaps, two potential near-term launch assets, an early HER2 asset, and synergy with GSK's lung oncology ADC platform. The implication for China biotech is clear: do not screen targets by patient count alone; look for small-pool, high-certainty global BD assets.`;
+function copySummary(){navigator.clipboard?.writeText(summary).then(()=>showToast()).catch(()=>showToast('Copy failed. Please select the text manually.'));}
+function showToast(t='Core thesis copied'){const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1600)}
+function updateProgress(){const h=document.documentElement;const sc=h.scrollTop;const max=h.scrollHeight-h.clientHeight;document.getElementById('progress').style.width=(max?sc/max*100:0)+'%'}
+window.addEventListener('scroll', updateProgress, {passive:true}); updateProgress();
+const chips=[...document.querySelectorAll('.chip')]; const sections=chips.map(c=>document.querySelector(c.getAttribute('href'))).filter(Boolean);
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){chips.forEach(c=>c.classList.toggle('active', c.getAttribute('href')==='#'+e.target.id));}})}, {rootMargin:'-45% 0px -45% 0px', threshold:0}); sections.forEach(s=>obs.observe(s));
+</script>
+<!-- ARTIFACT_METADATA
+Title: GSK x Nuvalent mobile analysis, English LinkedIn edition
+Model/Tool: GPT-5.5 Thinking + Codex
+Generated At: 2026-06-09 Asia/Shanghai
+Source Mode: Official press releases and reputable oncology coverage; raw links embedded in source section
+-->
+</body>
+</html>
